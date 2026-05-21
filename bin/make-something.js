@@ -1031,7 +1031,7 @@ Soft: ≥2 suppliers quoted · payment terms agreed · 3rd-party inspection acce
 Agents: sourcing-skeptic, unit-econ-critic
 Target: ≥18/25
 
-## Gate: 3D print → factory sample
+## Gate: 3d-print → factory sample
 Hard: All dimensional gates in to-factory-checklist.md pass · mechanism validated across ≥2 iterations · someone other than designer has used it · dfm-reviewer reviewed for material translation · gaps documented
 Soft: Print readiness score ≥20/25 · logo placement confirmed
 Agents: dfm-reviewer
@@ -1279,12 +1279,23 @@ Before generating, read:
 - 04-prototyping/test-log.md (to identify issues from prior iterations)
 
 Ask me:
-1. Which iteration is this? (v1, v2, pre-production, pre-shipment)
-2. Inspection type: sample review (self) / pre-production (3rd party) / pre-shipment (3rd party)?
-3. Total production quantity (for AQL calculation)
-4. Any specific issues from the previous iteration to re-check?
+1. Which iteration is this? (v1, v2, pre-production, pre-shipment, or a 3D print iteration?)
+2. Is this a 3D print review or a factory sample / production review?
+3. Inspection type: self-review / 3rd-party pre-production / 3rd-party pre-shipment?
+4. Total production quantity (for AQL calculation — skip if 3D print)
+5. Any specific issues from the previous iteration to re-check?
 
-Generate a tailored checklist with three tiers:
+**If this is a 3D print iteration:**
+Generate a print-specific checklist focused on what home printing can and cannot validate:
+- Dimensional accuracy (measure against spec table)
+- Layer adhesion and structural integrity
+- Mechanism function and snap-fit engagement
+- Ergonomics and grip (subjective — note by whom tested)
+- Wall thickness and infill consistency
+Explicitly exclude: thermal performance, leak resistance, surface finish, production-grade durability — these are factory sample gates, not 3D print gates.
+
+**If this is a factory sample or production run:**
+Generate a full factory checklist with three tiers:
 - CRITICAL: any single failure = reject entire lot
 - MAJOR: AQL 2.5 threshold (2+ failures in sample = reject)
 - MINOR: note and monitor, does not trigger rejection
