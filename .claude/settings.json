@@ -1,0 +1,46 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(context/**)",
+      "Read(01-research/**)",
+      "Read(02-design/**)",
+      "Read(03-sourcing/**)",
+      "Read(04-prototyping/**)",
+      "Read(05-ops/**)",
+      "Read(06-gtm/**)",
+      "Read(07-launch/**)",
+      "Read(prompts/**)",
+      "Read(CLAUDE.md)",
+      "Write(context/decisions.md)",
+      "Write(03-sourcing/suppliers/**)",
+      "Write(03-sourcing/supplier-overview.md)",
+      "Write(04-prototyping/test-log.md)",
+      "Write(04-prototyping/3d-print/print-log.md)",
+      "Write(05-ops/landed-cost-model.csv)"
+    ],
+    "deny": []
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/session-state.sh"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/decisions-reminder.sh \"$TOOL_INPUT_PATH\""
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+item,notes,unit_cost_usd,pct_of_retail
+factory_unit_price,"FOB Ningbo, 500 units/colour x 5 colours",4.20,12.0%
+freight_ocean,"LCL Ningbo to LA, 2500 units (~1.2 CBM), ~$380/CBM",0.73,2.1%
+freight_last_mile,Drayage LA port to 3PL (ShipBob LA),0.18,0.5%
+import_duties,"HS 7323.93 stainless kitchenware, 2% duty rate",0.08,0.2%
+customs_brokerage,"$180 brokerage fee / 2500 units",0.07,0.2%
+3pl_receiving,"ShipBob inbound receiving, $0.50/unit",0.50,1.4%
+3pl_storage,"$0.40/unit/month x avg 2 months",0.80,2.3%
+3pl_pick_pack,"ShipBob pick + pack + box, per order",2.25,6.4%
+3pl_outbound_ship,"USPS Ground Advantage avg, 1lb package",6.49,18.5%
+payment_processing,"Shopify Payments 2.9% + $0.30 on $34.99",1.31,3.7%
+returns_allowance,"Est. 4% return rate x $4.20 unit cost",0.17,0.5%
+,,, 
+total_cogs,,16.78,47.9%
+,,, 
+retail_price,Target price,34.99,100%
+gross_profit,retail_price minus total_cogs,18.21,
+gross_margin_pct,Target was 67%,52.0%,
+,,, 
+MARGIN GAP NOTE,Current 52% vs 67% target — 15pt gap. Main levers: shipping cost (6.49) and 3PL pick/pack (2.25). See supply-chain.md for options.,,

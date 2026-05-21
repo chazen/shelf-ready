@@ -1,0 +1,28 @@
+{
+  "name": "make-something",
+  "version": "0.1.0",
+  "description": "A Claude Code workspace for solo founders building physical products — from idea to shelf.",
+  "bin": {
+    "make-something": "./bin/make-something.js"
+  },
+  "keywords": [
+    "claude-code",
+    "product-development",
+    "physical-product",
+    "sourcing",
+    "manufacturing",
+    "supply-chain",
+    "go-to-market",
+    "solo-founder"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/make-something"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

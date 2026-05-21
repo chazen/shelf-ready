@@ -1,0 +1,12 @@
+component,description,material,qty_per_unit,unit_cost_usd,supplier_candidate,notes
+outer_shell,Double-wall outer body 20oz,18/8 stainless steel,1,3.20,Zhejiang Everflow,FOB quote v1
+inner_wall,Vacuum inner wall,18/8 stainless steel,1,,Zhejiang Everflow,included in shell quote
+lid_assembly,Twist-off BPA-free PP lid with aluminium carabiner,PP + 6061 aluminium,1,0.65,Zhejiang Everflow,lid + carabiner as one assembly
+silicone_seal,Compression lid gasket,Food-grade silicone FDA,1,0.08,Zhejiang Everflow,included in lid quote
+base_pad,Non-slip base pad,TPE rubber,1,0.05,Zhejiang Everflow,
+packaging_box,Recycled kraft retail box custom print,Recycled kraft,1,0.35,Local print or supplier,
+packaging_insert,EPE foam ring top and bottom,Recycled EPE,1,0.12,Zhejiang Everflow,
+laser_engraving,Logo engraving on body,,1,0.15,Zhejiang Everflow,per unit setup amortised at 500 MOQ
+,,,,,,
+TOTAL UNIT COGS (FOB),,,,4.60,,at 500 units MOQ
+TARGET COGS (landed),,,,,, 11.50 including freight duties 3PL
